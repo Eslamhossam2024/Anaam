@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh; 
+    background-image: url("1515.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
+}
+/* start  header  */
+.container{
+    min-width: 100%;
+    min-height: 100%;
+    transition: 1s;
+    background-size: cover;       
+    background-repeat: no-repeat;
+    background-position: center;  
+}
+header{
+    padding: 20px;
+    width: 80%;
+    margin: outo;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;  
+    
+}
+.logo{
+    width: 40px;
+    animation-name: rotate360;
+    animation-duration: 20s;
+    animation-itertion-count: infinite;
+}
+@keyframes rotate360{
+    from{
+        transform: rotatey(0deg);
+}
+    to{
+     transform: rotatey(360deg);  
+     }
+}
+     
+header ul li{
+    display: inline-block;
+    padding: 5px;
+    margin-top: 0px; 
+}
+header ul li a {
+    margin-left: 50px;
+    padding: 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 15px; 
+    transition: 0.5s ;
+    
+}
+header ul li a:hover {
+    border: 2px solid #ffdfaa ;
+    color: #ffffff;
+    letter-spacing: 5px;
+} 
+/* End  header  */
+/* start  content */
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 80px;
+    margin: outo;
+    margin-top: 130px;;
+}
+.text{
+    width: 40%;
+   color: #ffffff; 
+}
+.content pre{
+    font-size: 30px;
+    color: #ffbfbf;
+    margin-left: 100px;
+    text-shadow: 4px 5px 5px #ca6411d6;
+}
+marquee {
+    padding: 10px 0;
+    width: 400px;
+}
+marquee p {
+    color: #815897d6;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #975726d6;
+}
+.content.image {
+    width: 30%;
+}
+.content .image img{
+    width: 400px;
+    margin-left: 400px;
+    transition: 0.5s ;
+    filter: drop-shadow(4px 5px 5px #977058d6);
+    animation-name: rotate360;
+    animation-duration: 20s;
+    animation-itertion-count: infinite;
+}
+/* End   content */ 
+/* Start   icon */ 
+.icon {
+    position: fixed; 
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex; 
+    gap: 15px; 
+}
+.icon img {
+    width: 80px; 
+    transition: 0.3s;
+    cursor: pointer;
+}
+.icon img:hover {
+    transform: scale(1.2);
+}
+/* End   icon */ 
+
+
